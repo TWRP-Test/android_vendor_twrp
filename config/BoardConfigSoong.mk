@@ -6,6 +6,7 @@ twrp_scalar = $(strip $(patsubst "%",%,$(strip $(1))))
 # Add variables that we wish to make available to soong here.
 EXPORT_TO_SOONG := \
     KERNEL_ARCH \
+    TARGET_ARCH \
     KERNEL_BUILD_OUT_PREFIX \
     KERNEL_CROSS_COMPILE \
     KERNEL_MAKE_CMD \
@@ -23,6 +24,7 @@ EXPORT_TO_SOONG := \
     TARGET_RECOVERY_PIXEL_FORMAT \
     TW_EXTRA_LANGUAGES \
     TW_INCLUDE_WIFI \
+    TW_INCLUDE_FTPFS \
     TWRP_CUSTOM_KEYBOARD \
     AB_OTA_UPDATER \
     TW_TARGET_USES_QCOM_BSP \
